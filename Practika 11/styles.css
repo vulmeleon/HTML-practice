@@ -1,0 +1,26 @@
+/* Задача из части про span — размер шрифта 30px для класса xxx */
+.xxx {
+    font-size: 30px;
+}
+
+/* Задача 1 из части про div — разные цвета для разных дивов */
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.blue {
+    color: blue;
+}
+
+/* Задача 2 из части про div — общие классы для дивов */
+.color-red {
+    color: red;
+}
+
+.color-green {
+    color: green;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Селекторы атрибутов в CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Селекторы атрибутов</h1>
+    <p title="подсказка">Абзац с атрибутом title</p>
+    <p>Обычный абзац без title</p>
+    <div title="еще подсказка">Див с атрибутом title</div>
+    <p title="привет">Абзац с title равным "привет"</p>
+    <p title="пока">Абзац с title равным "пока" (не выберется)</p>
+    <a href="http://example.com">Ссылка на http://</a><br>
+    <a href="https://example.com">Ссылка на https:// (не выберется)</a><br>
+    <a href="page.html">Ссылка на .html</a><br>
+    <a href="page.htm">Ссылка на .htm (не выберется)</a><br>
+    <a href="http://example.com/page.html">Ссылка на http:// и .html</a>
+    <p title="здесь написано привет">Абзац со словом "привет" в title</p>
+    <p title="приветмир">Абзац со словом "привет" слитно (не выберется)</p>
+    <p title="скажем привет друзьям">Абзац с отдельным словом "привет"</p>
+    <p class="top-header">Абзац с классом top-header</p>
+    <p class="top-menu">Абзац с классом top-menu</p>
+    <p class="top-footer">Абзац с классом top-footer</p>
+    <p class="header-top">Абзац с классом header-top (не выберется)</p>
+    <p class="top">Абзац с классом top (выберется?) Да, так как начинается с top-? Нет, нужно top-)</p>
+
+</body>
+
+</html>

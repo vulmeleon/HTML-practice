@@ -1,0 +1,45 @@
+p {
+    color: red;
+}
+h1 {
+    color: green;
+}
+
+h2 {
+    color: blue;
+}
+
+h3 {
+    color: red;
+}
+
+p {
+    color: orange;
+}
+h1 {
+    color: green;
+}
+
+h2 {
+    color: blue;
+}
+
+h3 {
+    color: red;
+}
+
+p {
+    color: orange;
+}
+body {
+    background-color: #f0f0f0;  
+}
+
+h1 {
+    background-color: rgb(200, 230, 200);  
+}
+
+.special {
+    color: rgb(255, 100, 100);  
+    background-color: #333333;   
+}

@@ -1,0 +1,78 @@
+/* Задача: h2 и h3 с классом header */
+h2.header {
+    font-size: 40px;
+}
+
+h3.header {
+    font-size: 30px;
+}
+
+/* Задача: зеленый/красный + большой/маленький шрифт */
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
+
+.big {
+    font-size: 30px;
+}
+
+.small {
+    font-size: 12px;
+}
+
+/* Пример трех придуманных классов */
+.bold {
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.background-yellow {
+    background-color: yellow;
+}
+
+/* Задача: блоки с id */
+#elem1 {
+    color: red;
+}
+
+#elem2 {
+    color: green;
+}
+
+#elem3 {
+    color: blue;
+}
+
+/* Задача 1: все h2 внутри #elem */
+#elem h2 {
+    color: purple;
+}
+
+/* Задача 2: все .text внутри #elem */
+#elem .text {
+    color: orange;
+}
+
+/* Задача 3: все p.text внутри #elem */
+#elem p.text {
+    color: brown;
+}
+
+/* Задача 4: все li.text внутри #elem */
+#elem li.text {
+    color: pink;
+}
+
+/* Задача: элемент с тремя классами одновременно */
+.eee.zzz.ccc {
+    color: red;
+    font-weight: bold;
+    background-color: lightgray;
+}

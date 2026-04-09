@@ -1,0 +1,51 @@
+/* Наследование — родитель и потомок */
+p {
+    color: red;
+}
+
+i {
+    color: blue;
+}
+
+/* Задача 1 — группировка селекторов */
+h1, h2, h3 {
+    color: red;
+}
+
+/* Задача 2 — общие свойства вынесены в группу */
+h1, h2, p {
+    color: red;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: left;
+}
+
+p {
+    font-size: 20px;
+    text-align: justify;
+}
+
+/* Задача 3 — ещё одна группировка */
+h1, h2, h3 {
+    color: green;
+    font-weight: normal;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: left;
+}
+
+h3 {
+    text-align: right;
+}

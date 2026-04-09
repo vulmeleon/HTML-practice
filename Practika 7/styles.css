@@ -1,0 +1,32 @@
+/* Задача 1 */
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: normal;
+}
+
+/* Задача 3 и 4 — для абзацев */
+p {
+    font-size: 30px;
+    line-height: 1.5;  /* задача 4, видимый промежуток 15px */
+    font-family: Arial; /* задача 2 */
+}
+
+/* Задача 5 — сокращение */
+.example-5 {
+    font: italic bold 20px/30px Arial;
+}
+
+/* Задача 6 — сокращение */
+.example-6 {
+    font: italic 20px/30px Arial;
+}
+
+/* Задача 7 — сокращение */
+.example-7 {
+    font: bold 20px/30px Arial;
+}

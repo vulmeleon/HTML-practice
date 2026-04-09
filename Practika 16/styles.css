@@ -1,0 +1,113 @@
+/* Пример из теории */
+.bg-example {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+}
+
+/* Задача 1 — три блока */
+.task1-block1 {
+    background-color: red;
+    width: 200px;
+    height: 100px;
+}
+
+.task1-block2 {
+    background-color: green;
+    width: 200px;
+    height: 100px;
+}
+
+.task1-block3 {
+    background-color: blue;
+    width: 200px;
+    height: 100px;
+}
+
+/* Задача 2 — три блока */
+.task2-block1 {
+    background-color: #ffcccc;
+    width: 300px;
+    height: 80px;
+}
+
+.task2-block2 {
+    background-color: #ccffcc;
+    width: 300px;
+    height: 80px;
+}
+
+.task2-block3 {
+    background-color: #ccccff;
+    width: 300px;
+    height: 80px;
+}
+
+/* Типы границ */
+.border-solid {
+    border-width: 3px;
+    border-color: red;
+    border-style: solid;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.border-dotted {
+    border-width: 3px;
+    border-color: red;
+    border-style: dotted;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.border-dashed {
+    border-width: 3px;
+    border-color: red;
+    border-style: dashed;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.border-ridge {
+    border-width: 5px;
+    border-color: gray;
+    border-style: ridge;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.border-double {
+    border-width: 5px;
+    border-color: blue;
+    border-style: double;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* Задачи на рамки (повторить по образцу) */
+.frame1 {
+    border-width: 2px;
+    border-color: red;
+    border-style: solid;
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.frame2 {
+    border-width: 3px;
+    border-color: green;
+    border-style: dotted;
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.frame3 {
+    border-width: 4px;
+    border-color: blue;
+    border-style: dashed;
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
